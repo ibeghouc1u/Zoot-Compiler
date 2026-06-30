@@ -1,0 +1,9 @@
+.data
+.text
+main:
+li $v0 , 10    #mettre la valeur 10 dans le registre $v0
+move $a0 , $v0    # $a0  (valeur à afficher) 
+li $v0 , 1 	 # $v0 <- 1 (code du print entier) 
+syscall 	# afficher
+
+

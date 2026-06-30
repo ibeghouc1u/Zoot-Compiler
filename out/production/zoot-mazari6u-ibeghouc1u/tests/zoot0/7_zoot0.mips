@@ -1,0 +1,10 @@
+.data
+etiquetteUnique0: .asciiz "Bonjour Monde !"
+.text
+main:
+la $v0, etiquetteUnique0
+move $a0, $v0    # Charger l'adresse de la chaîne dans $a0
+li $v0, 4        # Code de syscall pour afficher une chaîne
+syscall          # Appeler le syscall
+
+

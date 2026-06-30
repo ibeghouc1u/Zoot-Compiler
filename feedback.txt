@@ -1,0 +1,13 @@
+0/9 tests succeeded
+the homework submission is late
+zoot0: 0/20
+
+20/22 tests succeeded
+zoot1: 18/20
+
+30 succès sur 30 tests,
+zoot2: 20/20
+
+24 succèsses sur 24 tests
+zoot3: 20/20
+

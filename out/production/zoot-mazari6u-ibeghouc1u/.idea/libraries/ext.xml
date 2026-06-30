@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="ext">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ext/Mars4_5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ext/jflex-1.6.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ext/java-cup-11a.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
