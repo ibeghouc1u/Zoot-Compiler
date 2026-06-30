@@ -108,6 +108,4 @@ example.mips
 
 This project was developed as part of a compiler design and programming languages course. Its goal is to demonstrate the implementation of the main phases of a compiler, from lexical analysis to code generation.
 
-## Authors
 
-Developed as an academic compiler project.
